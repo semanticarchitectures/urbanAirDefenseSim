@@ -1,0 +1,2 @@
+[console_scripts]
+air-defense-sim-server = air_defense_sim.mcp_server.server:main
